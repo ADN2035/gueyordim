@@ -16,7 +16,7 @@ for (const p of pages) {
     if (!fs.existsSync(f)) dire(p, `introuvable ${u}`);
     else if (ancre && !fs.readFileSync(f, 'utf8').includes(`id="${ancre}"`)) dire(p, `ancre absente ${u}`);
   }
-  for (const m of t.match(/(?:gueyordimcom\.(?:wordpress|files)|i\d\.wp|gravatar|1drv)\.[a-z.]+[^"'\s<]*/g) ?? []) dire(p, `reste de l'ancien site ${m}`);
+  for (const m of t.match(/(?:gueyordimcom\.(?:wordpress|files)|i\d\.wp|gravatar|1drv|mailchi|eepurl)\.[a-z.]+[^"'\s<]*/g) ?? []) dire(p, `reste de l'ancien site ${m}`);
 }
 for (const a of fs.readFileSync('outils/adresses-origine.txt', 'utf8').split('\n').filter(Boolean)) if (!fs.existsSync(path.join(D, a, 'index.html'))) dire('adresse d’origine', `perdue ${a}`);
 console.log(`${pages.length} pages, ${erreurs} problème(s)`);

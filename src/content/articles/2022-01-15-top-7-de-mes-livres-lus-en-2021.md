@@ -13,7 +13,6 @@ image: "/wp-content/uploads/2022/01/pic-attached.png"
 <p class="wp-block-paragraph">Je précise juste que je ne vais pas mentionner de livres religieux dans ce classement&nbsp;– Tout simplement parce que je les lis différemment – . Je ne parlerai pas non plus de livres de maths ou de physique pour les mêmes raisons.</p>
 <p class="wp-block-paragraph">L’objectif c’est de te donner un peu de matière concrète pour répondre à la fameuse question que je reçois souvent&nbsp;: <em>‘’Par où commencer&nbsp;?’’.</em> Donc, si un de ces thèmes te parle, piques-en un et regarde le livre.</p>
 <p class="wp-block-paragraph">Je ne fais pas ici de résumé de ces livres parce que je ne veux pas spoiler le contenu. Je vais juste essayer de décrire la promesse du livre à chaque fois.</p>
-<p class="wp-block-paragraph">Pour avoir accès à mes e-mails secrets, voici le <a href="https://mailchi.mp/043d8982459e/gueyordimnewsletter" target="_blank" rel="noreferrer noopener">lien</a>. J’écris moi-même mes mails, ce n’est pas une séquence automatique&nbsp;; donc les anciens mails que j’ai envoyés sont perdus pour toujours, mais si vous vous inscrivez maintenant, vous aurez tous les prochains.</p>
 <p class="wp-block-paragraph">N’oubliez pas&nbsp;:</p>
 <ul class="wp-block-list"><li><strong><em>‘’Investissez en vous car vous êtes votre ressource la plus précieuse’’ </em></strong>  Warren Buffett.</li><li><strong><em>‘’On ne sait pas ce qu’on ne sait pas’’ </em></strong> Moi-même.</li><li><strong><em>‘’L’éducation est l’arme la plus puissante pour développer un pays’’</em></strong> Nelson Mandela.</li></ul>
 <p class="wp-block-paragraph">7. <strong> Attached: The New Science of Adult Attachment and How it can help you Find and keep Love </strong>par  <em>Amir Levine</em> et <em>Rachel Heller</em></p>
@@ -58,6 +57,6 @@ image: "/wp-content/uploads/2022/01/pic-attached.png"
 <p class="wp-block-paragraph">Voici le <a href="https://www.amazon.fr/Deep-Work-Focused-Success-Distracted/dp/0349411905/ref=sr_1_1?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&amp;crid=3N9YLS5FLD774&amp;keywords=deep+work+cal+newport&amp;qid=1642267430&amp;sprefix=deep+work+cal+newport%2Caps%2C747&amp;sr=8-1" target="_blank" rel="noreferrer noopener">lien</a> pour acheter le livre (en anglais).</p>
 <p class="has-background-color has-text-color wp-block-paragraph" aria-hidden="true">&nbsp;</p>
 <p class="wp-block-paragraph">Les livres qui ont de la valeur ne sont pas ceux qui ont été lus, mais ceux qui sont encore non lus. Parce qu’ils représentent la connaissance manquante, et donc l’espoir réel d’un lendemain meilleur.</p>
-<p class="wp-block-paragraph">Je rappelle le <a rel="noreferrer noopener" href="https://mailchi.mp/043d8982459e/gueyordimnewsletter" target="_blank">lien</a> pour avoir accès à mes e-mails secrets.</p>
+<p class="wp-block-paragraph">Vous pouvez aussi regarder les autres articles du <a href="/blog/">blog</a>.</p>
 <p class="wp-block-paragraph">Bon week-end,</p>
 <p class="wp-block-paragraph">Alain Didier.</p>

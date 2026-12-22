@@ -20,5 +20,5 @@ image: "/wp-content/uploads/2021/07/loi-de-parkinson.png"
 <p class="wp-block-paragraph">La première étape est de l’écrire sur un bout de papier. C’est 10 secondes, mais cela te permettra de faire ce switch mental déjà. Il faut t’entourer au maximum de cette nouvelle information: tu peux coller des post-it partout, l’écrire en fond d’écran de ton téléphone ou de ta machine. L’autre avantage de cela en plus de te conditionner est de te rappeler en cas d’oubli.</p>
 <p class="wp-block-paragraph">La deuxième étape est de te mettre dans l’état mental de quelqu’un qui a un examen ce nouveau jour-là, et de te demander si dans ce cas, Facebook est vraiment le lieu où tu dois être maintenant.</p>
 <p class="wp-block-paragraph">La troisième étape est de te mettre au boulot.</p>
-<p class="wp-block-paragraph">Si ce type d’informations t’intéresse, je t’invite à t’inscrire à la <a rel="noreferrer noopener" href="https://mailchi.mp/dcd3b580d01e/conseils-productivit" target="_blank">newsletter</a> pour en recevoir de plus profondes même.</p>
+<p class="wp-block-paragraph">Si ce type d’informations t’intéresse, je t’invite à lire aussi <a href="/2021/10/16/comment-avoir-envie-de-commencer-une-tache-difficile-sans-deadline/">Comment avoir envie de commencer une tâche difficile ? (Sans Deadline)</a>.</p>
 <p class="wp-block-paragraph">Excellent week-end à toi.</p>

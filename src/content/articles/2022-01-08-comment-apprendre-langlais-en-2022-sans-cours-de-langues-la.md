@@ -16,7 +16,6 @@ image: "/wp-content/uploads/2022/01/colline-de-la-frustration.png"
 <p class="wp-block-paragraph">Ce sera une approche qui s’adapte à vos contraintes quotidiennes et qui ne requiert pas de cours de langues. Mais évidemment, si vous pouvez faire des cours, faites-le&nbsp;; parce que le défaut majeur de cette approche c’est que vous deviendrez extrêmement bons pour lire, entendre et écrire en anglais, mais un peu moins pour parler (on ne peut pas tout avoir dans la vie hahaha).</p>
 <p class="wp-block-paragraph">Les trois points clés de cette approche sont déjà de comprendre comment ça va te changer la vie d’être fluent en anglais (pour que tu comprennes bien les enjeux)&nbsp;; Puis, d’identifier les problèmes qui te bloquent aujourd’hui (mais qui sont en fait de faux problèmes)&nbsp;; Et enfin connaitre les éléments importants à intégrer.</p>
 <p class="wp-block-paragraph">                    <strong> I. Parler anglais est un super-pouvoir</strong></p>
-<p class="wp-block-paragraph">Avant de débuter, je rappelle que le meilleur endroit pour recevoir mes messages secrets c’est par mail, voici le <a href="https://mailchi.mp/043d8982459e/gueyordimnewsletter" target="_blank" rel="noreferrer noopener">lien</a>.</p>
 <ol class="wp-block-list" type="1"><li><strong>Comment créer des opportunités (ou plutôt les voir…)</strong></li></ol>
 <p class="wp-block-paragraph">Je pense que ce n’est un secret pour personne&nbsp;: le monde anglo-saxon regorge d’opportunités d’ordre académique.</p>
 <p class="wp-block-paragraph">Les pays non anglophones essayent de combattre, mais les faits sont là&nbsp;: la recherche de haut niveau se fait en anglais. C’est la raison pour laquelle, même dans les pays où l’anglais n’est pas une langue officielle, les cours de niveau supérieur peuvent se faire en anglais.</p>
@@ -81,6 +80,6 @@ image: "/wp-content/uploads/2022/01/colline-de-la-frustration.png"
 <p class="wp-block-paragraph">La règle d’or c’est de ne jamais manquer deux jours consécutifs.</p>
 <p class="wp-block-paragraph">Prends un carnet dans lequel tu coches les jours où tu as fait tes exercices&nbsp;; et le but c’est de ne jamais briser la chaîne.</p>
 <p class="wp-block-paragraph">Tu peux aussi pour te motiver chercher à intégrer une communauté virtuelle anglo-saxonne. Tu peux facilement trouver cela grâce à une recherche Google.</p>
-<p class="wp-block-paragraph">Je rappelle le <a rel="noreferrer noopener" href="https://mailchi.mp/043d8982459e/gueyordimnewsletter" target="_blank">lien</a> pour intégrer la liste e-mail.</p>
+<p class="wp-block-paragraph">Tu peux aussi regarder les autres articles du <a href="/blog/">blog</a>.</p>
 <p class="wp-block-paragraph">À bientôt,</p>
 <p class="wp-block-paragraph">Alain Didier.</p>

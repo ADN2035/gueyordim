@@ -54,7 +54,7 @@ image: "/wp-content/uploads/2021/09/feuille-de-budget.png"
 <p class="wp-block-paragraph">Soyez créatifs, écoutez de quoi les gens se plaignent au quotidien&nbsp;: développez des solutions et vendez-les&nbsp;; ou bien identifiez des tendances futures qui peuvent être rentables.</p>
 <p class="wp-block-paragraph"><strong>                   III. Comment gérer son budget étudiant</strong></p>
 <p class="wp-block-paragraph">Il y a plusieurs écoles dans ce sens. Je vais m’inspirer de la méthodologie de la vidéo que je considère comme la meilleure de la chaîne YouTube&nbsp;: Investir au pays. Pour voir la vidéo, voici le <a href="https://www.youtube.com/watch?v=d5j2MUbybG4" target="_blank" rel="noreferrer noopener">lien</a>.</p>
-<p class="wp-block-paragraph">Voici la <a rel="noreferrer noopener" href="https://mailchi.mp/ff25cf54e3f0/feuille-de-budget" target="_blank">feuille</a> que vous devez remplir en gros&nbsp;(Je vous demande juste votre adresse mail pour vous donner la version Pdf, mais vous pouvez aussi faire un Screenshot si vous voulez).</p>
+<p class="wp-block-paragraph">Voici la <a href="/wp-content/uploads/2021/09/feuille-de-budget.png" target="_blank" rel="noopener">feuille</a> que vous devez remplir en gros&nbsp;(Vous pouvez la télécharger ou faire un Screenshot si vous voulez).</p>
 <figure class="wp-block-gallery aligncenter columns-1 is-cropped wp-block-gallery-1 is-layout-flex wp-block-gallery-is-layout-flex"><ul class="blocks-gallery-grid"><li class="blocks-gallery-item"><figure><img loading="lazy" width="661" height="729" src="/wp-content/uploads/2021/09/feuille-de-budget.png" alt="" class="wp-image-503" /></figure></li></ul></figure>
 <p class="wp-block-paragraph">Pour gérer votre budget une fois que vous avez une source de revenu assez stable, vous devez&nbsp;:</p>
 <ol class="wp-block-list" type="1"><li><strong>Tracer vos dépenses.</strong></li></ol>
@@ -87,6 +87,6 @@ image: "/wp-content/uploads/2021/09/feuille-de-budget.png"
 <p class="wp-block-paragraph">Il y a plus de plaisir à donner qu’à recevoir&nbsp;: donner un argent gagné durement vous permet de réaliser que vous en tant qu’être humain, pouvez avoir un impact direct et positif sur la vie des autres.</p>
 <p class="wp-block-paragraph">Consacrez entre 5 et 10% de votre revenu à ce poste.</p>
 <p class="has-background-color has-text-color wp-block-paragraph" aria-hidden="true">&nbsp;</p>
-<p class="wp-block-paragraph">Si tu as trouvé le contenu de cette publication pertinent, alors tu as tout intérêt à t’inscrire à la&nbsp;<a href="https://mailchi.mp/dcd3b580d01e/conseils-productivit" target="_blank" rel="noreferrer noopener">newsletter</a>&nbsp;pour recevoir des conseils bien plus profonds.</p>
+<p class="wp-block-paragraph">Si tu as trouvé le contenu de cette publication pertinent, alors tu as tout intérêt à lire les autres articles sur l’<a href="/category/efficacite-personnelle/">efficacité personnelle</a>.</p>
 <p class="wp-block-paragraph">Excellente journée.</p>
 <p class="wp-block-paragraph">Alain Didier.</p>

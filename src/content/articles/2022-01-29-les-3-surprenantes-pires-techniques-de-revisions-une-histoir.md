@@ -54,7 +54,7 @@ image: "/wp-content/uploads/2022/01/depositphotos_174560872-stock-illustration-v
 <p class="wp-block-paragraph">Utiliser ces techniques est comparable à n’utiliser que son pouce et son index pour porter une tasse.</p>
 <p class="wp-block-paragraph">C’est pour cela que les étudiants qui n’ont même pas de cahier s’en sortent souvent bien mieux que ceux qui sont toujours au premier banc dans les amphis.</p>
 <p class="wp-block-paragraph">Jordana&nbsp;: Merci, à partir de demain, je vais tout changer. Fais-moi rentrer maintenant.</p>
-<p class="wp-block-paragraph">Œil&nbsp;: Oui, pour sortir c’est simple. Il te suffit de t’enregistrer à la liste e-mail. Voici le <a href="https://mailchi.mp/043d8982459e/gueyordimnewsletter" target="_blank" rel="noreferrer noopener">lien</a>.</p>
+<p class="wp-block-paragraph">Œil&nbsp;: Oui, pour sortir c’est simple. Il te suffit d’aller lire les autres articles du <a href="/blog/">blog</a>.</p>
 <p class="wp-block-paragraph">De retour au monde réel pour de vrai, Jordana constate qu’elle n’a pas reçu d’appel du tout. Était-ce un rêve ou bien la réalité&nbsp;?</p>
 <p class="has-background-color has-text-color wp-block-paragraph" aria-hidden="true">&nbsp;</p>
 <p class="wp-block-paragraph">Si ce format de publication dans lequel j’écris une histoire et je fais parler des personnages vous plaît, il faut me le dire. Sérieusement, si vous ne dites rien je n’ai aucun moyen de savoir s’il faut continuer dans ce style de format ou revenir au précédent&nbsp;; d’autant plus que ce type d’histoire est plus difficile pour moi à raconter que des publications classiques.</p>

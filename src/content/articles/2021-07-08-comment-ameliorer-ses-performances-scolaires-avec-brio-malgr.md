@@ -27,5 +27,5 @@ image: "/wp-content/uploads/2021/07/pexels-kampus-production-5940845.jpg"
 <div class="wp-block-image"><figure class="aligncenter size-large is-resized"><img loading="lazy" src="/wp-content/uploads/2021/07/pexels-kampus-production-5940845.jpg" alt="" class="wp-image-75" width="559" height="372" /></figure></div>
 <p class="wp-block-paragraph">Il vaut bien mieux utiliser votre mode Deep Work pour traiter des tâches complexes que pour faire des choses plus simples comme envoyer des émojis qui en soi ne nécessitent pas ce mode.</p>
 <p class="wp-block-paragraph">Merci d’avoir lu cet article jusqu’à la fin.</p>
-<p class="wp-block-paragraph">Sinon, si les thématiques sur l’apprentissage, la concentration, l’orientation académique, la productivité te parlent, alors tu peux t’inscrire gratuitement à ma liste email en allant sur le <a rel="noreferrer noopener" href="https://mailchi.mp/dcd3b580d01e/conseils-productivit" target="_blank">lien</a>. C’est un format plus intime pour recevoir mes conseils les plus profonds.</p>
+<p class="wp-block-paragraph">Sinon, si les thématiques sur l’apprentissage, la concentration, l’orientation académique, la productivité te parlent, alors tu peux regarder les autres articles du <a href="/blog/">blog</a>.</p>
 <p class="wp-block-paragraph">Excellente journée.</p>
