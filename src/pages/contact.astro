@@ -1,0 +1,25 @@
+---
+import Page from '../layouts/Page.astro';
+import { COURRIEL } from '../site';
+---
+<Page titre="Contact" description="Écrire à Alain Didier, par WhatsApp ou par courriel.">
+  <p class="wp-block-paragraph">Contactez-nous via <a rel="noreferrer noopener" href="https://wa.me/message/DWGICVHBYBZ5B1" target="_blank">WhatsApp</a> ou via le formulaire ci-après :</p>
+  <p class="wp-block-paragraph" aria-hidden="true">&nbsp;</p>
+  <div class="jetpack-contact-form-container">
+    <form id="contact" class="contact-form commentsblock jetpack-contact-form__form" aria-label="Contact" data-courriel={COURRIEL}>
+      <div class="grunion-field-name-wrap grunion-field-wrap"><label for="prenom" class="grunion-field-label name">Prénom<span class="grunion-label-required">(obligatoire)</span></label><input type="text" id="prenom" name="prenom" class="name grunion-field" autocomplete="given-name" required /></div>
+      <div class="grunion-field-textarea-wrap grunion-field-wrap"><label for="message" class="grunion-field-label textarea">Message<span class="grunion-label-required">(obligatoire)</span></label><textarea id="message" name="message" rows="10" class="textarea grunion-field" required></textarea></div>
+      <div class="wp-block-jetpack-button wp-block-button"><button class="wp-block-button__link" type="submit">Contactez-nous</button></div>
+    </form>
+    <p class="note-formulaire">Le bouton ouvre votre messagerie avec le message déjà écrit. Vous pouvez aussi écrire à <a href={`mailto:${COURRIEL}`}>{COURRIEL}</a>.</p>
+  </div>
+</Page>
+<script>
+  const f = document.querySelector<HTMLFormElement>('#contact')!;
+  f.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const d = new FormData(f);
+    const prenom = String(d.get('prenom')).trim();
+    location.href = `mailto:${f.dataset.courriel}?subject=${encodeURIComponent(`Message de ${prenom} (Guèyordim)`)}&body=${encodeURIComponent(`${String(d.get('message')).trim()}\n\n${prenom}`)}`;
+  });
+</script>

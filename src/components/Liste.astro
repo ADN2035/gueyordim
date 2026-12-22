@@ -1,0 +1,17 @@
+---
+import { render } from 'astro:content';
+import Infos from './Infos.astro';
+import Pagination from './Pagination.astro';
+import { extrait, lien, type Article } from '../site';
+interface Props { liste: Article[]; racine: string; page: number; total: number; entier?: boolean }
+const { liste, racine, page, total, entier = false } = Astro.props;
+const rendus = await Promise.all(liste.map(async (a) => ({ a, Texte: entier ? (await render(a)).Content : null })));
+---
+{rendus.map(({ a, Texte }) => (
+  <article class="post type-post hentry entry">
+    <header class="entry-header responsive-max-width"><h2 class="entry-title"><a href={lien(a)} rel="bookmark">{a.data.title}</a></h2></header>
+    <div class="entry-content">{Texte ? <Texte /> : <p>{extrait(a)} <a class="more-link" href={lien(a)}>Lire la suite<span class="screen-reader-text"> de « {a.data.title} »</span></a></p>}</div>
+    <footer class="entry-footer responsive-max-width"><Infos a={a} liste /></footer>
+  </article>
+))}
+<Pagination racine={racine} page={page} total={total} />

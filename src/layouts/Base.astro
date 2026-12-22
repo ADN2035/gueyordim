@@ -1,0 +1,72 @@
+---
+import '../styles/polices.css';
+import '../styles/theme.css';
+import '../styles/ajouts.css';
+import { MENU, SLOGAN, TITRE } from '../site';
+
+interface Props {
+  titre: string;
+  description: string;
+  corps?: string;
+  image?: string;
+  type?: 'website' | 'article';
+  sansTitre?: boolean;
+}
+const { titre, description, corps = 'page singular', image = '/wp-content/uploads/2021/07/cropped-logo-gueyordim.png', type = 'website', sansTitre = false } = Astro.props;
+const ici = Astro.url.pathname;
+const actif = (l: string) => (l === '/' ? ici === '/' : ici.startsWith(l)) || (l === '/blog/' && /^\/(\d{4}|category|tag|author)\//.test(ici));
+const complet = sansTitre ? `${TITRE} : ${SLOGAN}` : `${titre} | ${TITRE}`;
+const adresse = new URL(import.meta.env.PROD && process.env.BASE ? process.env.BASE.replace(/\/$/, '') + ici : ici, Astro.site);
+const visuel = new URL(import.meta.env.PROD && process.env.BASE ? process.env.BASE.replace(/\/$/, '') + image : image, Astro.site);
+---
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{complet}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={adresse} />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+    <link rel="alternate" type="application/rss+xml" title={TITRE} href="/feed/index.xml" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:site_name" content={TITRE} />
+    <meta property="og:type" content={type} />
+    <meta property="og:title" content={sansTitre ? complet : titre} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={adresse} />
+    <meta property="og:image" content={visuel} />
+    <slot name="tete" />
+  </head>
+  <body class={`${corps} wp-custom-logo wp-embed-responsive wp-theme-pubvaria wp-child-theme-pubhever customizer-styles-applied image-filters-enabled hide-homepage-title mobile-nav-side`}>
+    <div id="page" class="site">
+      <a class="skip-link screen-reader-text" href="#content">Accéder au contenu</a>
+      <header id="masthead" class="site-header responsive-max-width has-logo has-title-and-tagline has-menu">
+        <div class="site-logo"><a href="/" class="custom-logo-link" rel="home"><img width="164" height="157" src="/wp-content/uploads/2021/07/cropped-logo-gueyordim.png" class="custom-logo" alt="Guèyordim, accueil" /></a></div>
+        <p class="site-description">{SLOGAN}</p>
+        <nav id="site-navigation" class="main-navigation" aria-label="Navigation principale">
+          <input type="checkbox" id="toggle" class="hide-visually" aria-label="Ouvrir le menu" />
+          <label for="toggle" id="toggle-menu" class="button">Menu <span class="dropdown-icon open">+</span><span class="dropdown-icon close">&times;</span></label>
+          <div class="main-menu-container">
+            <ul class="main-menu">
+              {MENU.map((m) => <li class:list={['menu-item', actif(m.lien) && 'current-menu-item']}><a href={m.lien} aria-current={ici === m.lien ? 'page' : undefined}>{m.nom}</a></li>)}
+            </ul>
+          </div>
+        </nav>
+      </header>
+
+      <div id="content" class="site-content">
+        <section id="primary" class="content-area">
+          <main id="main" class="site-main"><slot /></main>
+        </section>
+      </div>
+
+      <footer id="colophon" class="site-footer responsive-max-width">
+        <nav class="footer-navigation" aria-label="Menu du pied de page">
+          <ul class="footer-menu">{MENU.map((m) => <li class="menu-item"><a href={m.lien}>{m.nom}</a></li>)}</ul>
+        </nav>
+        <div class="site-info">© {new Date().getFullYear()} Alain Didier</div>
+      </footer>
+    </div>
+  </body>
+</html>

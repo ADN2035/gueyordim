@@ -1,0 +1,68 @@
+---
+import { render } from 'astro:content';
+import Base from '../../../../layouts/Base.astro';
+import Infos from '../../../../components/Infos.astro';
+import { CATEGORIES, articles, commentaires, dateLongue, lien, type Article } from '../../../../site';
+
+export const getStaticPaths = async () => {
+  const tous = await articles();
+  return tous.map((a, i) => {
+    const [an, mois, jour, adresse] = lien(a).split('/').filter(Boolean);
+    const proches = tous
+      .filter((b) => b.id !== a.id && b.data.image)
+      .map((b) => ({ b, n: b.data.categories.filter((c) => a.data.categories.includes(c)).length + 2 * b.data.etiquettes.filter((c) => a.data.etiquettes.includes(c)).length }))
+      .sort((x, y) => y.n - x.n || Math.abs(+x.b.data.date - +a.data.date) - Math.abs(+y.b.data.date - +a.data.date))
+      .slice(0, 3)
+      .map((x) => x.b);
+    return { params: { an, mois, jour, adresse }, props: { a, plusRecent: tous[i - 1], plusAncien: tous[i + 1], proches } };
+  });
+};
+
+interface Props { a: Article; plusRecent?: Article; plusAncien?: Article; proches: Article[] }
+const { a, plusRecent, plusAncien, proches } = Astro.props;
+const { Content } = await render(a);
+const c = commentaires(a);
+const adresse = new URL((process.env.BASE || '').replace(/\/$/, '') + lien(a), Astro.site).href;
+const partage = [
+  { nom: 'X', lien: `https://x.com/intent/post?text=${encodeURIComponent(a.data.title)}&url=${encodeURIComponent(adresse)}`, icone: 'M13.98 10.62 20.68 3h-1.59l-5.81 6.61L8.63 3H3.27l7.02 10.01L3.27 21h1.59l6.14-6.98L15.9 21h5.36l-7.28-10.38Zm-2.17 2.47-.71-1L5.43 4.17h2.44l4.57 6.4.71.99 5.94 8.32h-2.44l-4.84-6.79Z' },
+  { nom: 'Facebook', lien: `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(adresse)}`, icone: 'M12 2C6.5 2 2 6.5 2 12c0 5 3.7 9.1 8.4 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7C18.300 21.100 22 17 22 12c0-5.500-4.500-10-10-10z' },
+];
+---
+<Base titre={a.data.title} description={a.data.description} type="article" image={a.data.image ? `/vignettes/${a.data.adresse}.jpg` : undefined} corps="single single-post singular">
+  <article class="post type-post hentry entry">
+    <header class="entry-header responsive-max-width"><h1 class="entry-title">{a.data.title}</h1><div class="entry-meta"><Infos a={a} /></div></header>
+    <div class="entry-content">
+      <Content />
+      <div class="sharedaddy sd-sharing-enabled">
+        <div class="sd-block sd-social sd-social-icon-text sd-sharing"><h3 class="sd-title">Partager :</h3>
+          <div class="sd-content"><ul>{partage.map((p) => <li><a class="sd-button" rel="nofollow noopener noreferrer" target="_blank" href={p.lien} aria-label={`Partager sur ${p.nom}`}><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d={p.icone}></path></svg><span>{p.nom}</span></a></li>)}</ul></div>
+        </div>
+      </div>
+      <div id="jp-relatedposts" class="jp-relatedposts" style="display:block">
+        <h3 class="jp-relatedposts-headline"><em>Similaire</em></h3>
+        <div class="jp-relatedposts-items jp-relatedposts-items-visual jp-relatedposts-grid">
+          {proches.map((b) => (
+            <div class="jp-relatedposts-post jp-relatedposts-post-thumbs">
+              <a class="jp-relatedposts-post-a" href={lien(b)} tabindex="-1" aria-hidden="true"><img class="jp-relatedposts-post-img" loading="lazy" src={`/vignettes/${b.data.adresse}.jpg`} width="350" height="200" alt="" /></a>
+              <h4 class="jp-relatedposts-post-title"><a class="jp-relatedposts-post-a" href={lien(b)}>{b.data.title}</a></h4>
+              <time class="jp-relatedposts-post-date" style="display:block">{dateLongue(b.data.date)}</time>
+              <p class="jp-relatedposts-post-context">Dans « {CATEGORIES[b.data.categories[0]]} »</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+    <footer class="entry-footer responsive-max-width"><Infos a={a} /></footer>
+  </article>
+  <nav class="navigation post-navigation" aria-label="Articles">
+    <h2 class="screen-reader-text">Navigation des articles</h2>
+    <div class="nav-links">
+      {plusAncien && <div class="nav-previous"><a href={lien(plusAncien)} rel="prev"><span class="meta-nav">Article précédent</span><br /><span class="post-title">{plusAncien.data.title}</span></a></div>}
+      {plusRecent && <div class="nav-next"><a href={lien(plusRecent)} rel="next"><span class="meta-nav">Article suivant</span><br /><span class="post-title">{plusRecent.data.title}</span></a></div>}
+    </div>
+  </nav>
+  <div id="comments" class="comments-area responsive-max-width">
+    {c.nombre > 0 && <><h2 class="comments-title">{c.nombre} commentaire{c.nombre > 1 && 's'} sur « <span>{a.data.title}</span> »</h2><Fragment set:html={c.html} /></>}
+    <div class="comment-respond"><h3 class="comment-reply-title">Votre commentaire</h3><p>Pour réagir à cet article, <a href="/contact/">écrivez-moi</a>.</p></div>
+  </div>
+</Base>

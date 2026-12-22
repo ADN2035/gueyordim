@@ -1,0 +1,11 @@
+---
+import Base from '../../layouts/Base.astro';
+import Liste from '../../components/Liste.astro';
+import { articles, enPages } from '../../site';
+export const getStaticPaths = async () => enPages(await articles(), '/blog/');
+const p = Astro.props;
+---
+<Base titre={p.page > 1 ? `Blog, page ${p.page}` : 'Blog'} description="Les articles de Guèyordim sur l'apprentissage, l'orientation et l'efficacité personnelle, depuis 2021." corps="blog hfeed">
+  <h1 class="screen-reader-text">Blog</h1>
+  <Liste liste={p.liste} racine={p.racine} page={p.page} total={p.total} entier />
+</Base>

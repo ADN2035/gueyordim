@@ -1,0 +1,14 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Liste from '../../../components/Liste.astro';
+import { CATEGORIES, articles, enPages } from '../../../site';
+export const getStaticPaths = async () => {
+  const tous = await articles();
+  return Object.entries(CATEGORIES).flatMap(([c, nom]) => enPages(tous.filter((a) => (a.data.categories as string[]).includes(c)), `/category/${c}/`, { categorie: c }, { nom }));
+};
+const p = Astro.props;
+---
+<Base titre={`${p.nom}${p.page > 1 ? `, page ${p.page}` : ''}`} description={`Les articles de Guèyordim dans la catégorie « ${p.nom} ».`} corps="archive hfeed">
+  <header class="page-header responsive-max-width"><h1 class="page-title">Archives de la catégorie : <span class="page-description">{p.nom}</span></h1></header>
+  <Liste liste={p.liste} racine={p.racine} page={p.page} total={p.total} />
+</Base>

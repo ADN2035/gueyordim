@@ -1,0 +1,11 @@
+/* Ce que WordPress ajoutait page par page, et les rares différences avec l'original. */
+.lien-bleu a { color: var(--wp--preset--color--primary); }
+.lien-blanc a { color: var(--wp--preset--color--background); }
+.lien-noir a { color: var(--wp--preset--color--foreground); }
+.wp-container-core-columns-is-layout-7387b849 { flex-wrap: nowrap; }
+.sd-content .sd-button svg { fill: currentColor; vertical-align: -3px; margin-right: 6px; }
+.note-formulaire { font-size: 0.8em; margin-top: 1.5em; }
+/* Les grands tableaux défilent sur téléphone au lieu de déborder. */
+.wp-block-table { overflow-x: auto; }
+/* Articles écrits en Markdown : images centrées comme dans l'original. */
+.entry-content > p > img { display: block; margin-inline: auto; }

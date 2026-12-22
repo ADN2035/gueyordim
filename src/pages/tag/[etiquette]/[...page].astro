@@ -1,0 +1,14 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Liste from '../../../components/Liste.astro';
+import { ETIQUETTES, articles, enPages } from '../../../site';
+export const getStaticPaths = async () => {
+  const tous = await articles();
+  return Object.entries(ETIQUETTES).flatMap(([c, nom]) => enPages(tous.filter((a) => (a.data.etiquettes as string[]).includes(c)), `/tag/${c}/`, { etiquette: c }, { nom }));
+};
+const p = Astro.props;
+---
+<Base titre={`${p.nom}${p.page > 1 ? `, page ${p.page}` : ''}`} description={`Les articles de Guèyordim avec l’étiquette « ${p.nom} ».`} corps="archive hfeed">
+  <header class="page-header responsive-max-width"><h1 class="page-title">Archives de l’étiquette : <span class="page-description">{p.nom}</span></h1></header>
+  <Liste liste={p.liste} racine={p.racine} page={p.page} total={p.total} />
+</Base>

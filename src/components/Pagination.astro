@@ -1,0 +1,22 @@
+---
+interface Props { racine: string; page: number; total: number }
+const { racine, page, total } = Astro.props;
+const vers = (n: number) => (n === 1 ? racine : `${racine}page/${n}/`);
+const bout = total > 9 ? 1 : 0;
+const montre = Array.from({ length: total }, (_, i) => i + 1).filter((n) => n <= 1 || n > total - 1 || Math.abs(n - page) <= 1 + bout || (page <= 2 && n <= 3));
+---
+{total > 1 && (
+  <nav class="navigation pagination" aria-label="Pagination des publications">
+    <h2 class="screen-reader-text">Pagination des publications</h2>
+    <div class="nav-links">
+      {page > 1 && <a class="prev page-numbers" href={vers(page - 1)}><svg class="svg-icon" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"></path></svg> <span class="nav-prev-text">Articles plus récents</span></a>}
+      {montre.map((n, i) => (
+        <>
+          {i > 0 && n - montre[i - 1] > 1 && <span class="page-numbers dots">…</span>}
+          {n === page ? <span aria-current="page" class="page-numbers current">{n}</span> : <a class="page-numbers" href={vers(n)}>{n}</a>}
+        </>
+      ))}
+      {page < total && <a class="next page-numbers" href={vers(page + 1)}><span class="nav-next-text">Articles plus anciens</span> <svg class="svg-icon" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"></path></svg></a>}
+    </div>
+  </nav>
+)}

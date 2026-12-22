@@ -1,0 +1,11 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Liste from '../../../components/Liste.astro';
+import { articles, enPages } from '../../../site';
+export const getStaticPaths = async () => enPages(await articles(), '/author/noutchi/');
+const p = Astro.props;
+---
+<Base titre={`Articles de noutchi${p.page > 1 ? `, page ${p.page}` : ''}`} description={`Tous les articles d’Alain Didier sur Guèyordim.`} corps="archive hfeed">
+  <header class="page-header responsive-max-width"><h1 class="page-title">Archives de l’auteur : <span class="page-description">{'noutchi'}</span></h1></header>
+  <Liste liste={p.liste} racine={p.racine} page={p.page} total={p.total} />
+</Base>

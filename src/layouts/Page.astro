@@ -1,0 +1,11 @@
+---
+import Base from './Base.astro';
+interface Props { titre: string; description: string; html?: string; accueil?: boolean }
+const { titre, description, html, accueil = false } = Astro.props;
+---
+<Base titre={titre} description={description} sansTitre={accueil} corps={accueil ? 'home page singular' : 'page singular'}>
+  <article class="page type-page hentry entry">
+    <header class="entry-header responsive-max-width"><h1 class="entry-title">{titre}</h1></header>
+    <div class="entry-content">{html ? <Fragment set:html={html} /> : <slot />}</div>
+  </article>
+</Base>
