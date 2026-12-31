@@ -1,5 +1,5 @@
 ---
-title: "2027 : passer à un autre niveau"
+title: "2027 : Passer à un autre niveau"
 description: "Vos rêves ne sont pas trop grands, il leur manque un ordre. Comment construire la file de dominos qui relie votre feuille d'objectifs à demain matin."
 date: 2026-12-31T12:00:00+01:00
 adresse: "2027-passer-a-un-autre-niveau"
