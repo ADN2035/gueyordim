@@ -60,13 +60,13 @@ Personne ne vous l’a confiée. C’est vous qui avez ouvert la deuxième forma
 
 Vous souvenez-vous de la première fois où vous avez parlé de ce rêve à quelqu’un ? Vous parliez trop vite, et vos yeux brillaient. La dernière fois que l’on vous a demandé des nouvelles, vous avez répondu : « Ça avance. » Puis on a cessé de vous demander. Presque personne n’abandonne son rêve à voix haute. On dit « l’année prochaine », on le dit cinq ans de suite, et un soir on s’aperçoit que l’on n’en parle plus.
 
-Si quelqu’un d’autre vous avait volé ces années, vous seriez furieux, et vous ne lui pardonneriez pas. Alors soyez furieux ce soir. Cette colère est juste, et c’est même une bonne nouvelle : on ne se fâche pas pour un rêve qui est mort. Tournez-la contre cette façon de vivre, et gardez votre respect pour vous-même, vous en aurez besoin demain matin.
+Si quelqu’un d’autre vous avait volé ces années, vous seriez furieux, et vous ne lui pardonneriez pas. Si cette colère monte un peu ce soir, elle est juste, et c’est même une bonne nouvelle : on ne se fâche pas pour un rêve qui est mort. Tournez-la contre cette façon de vivre, et gardez votre respect pour vous-même, vous en aurez besoin demain matin.
 
-Puis décidez. Des vœux, nous en avons fait tous les 31 décembre. Décider vient d’un verbe latin qui veut dire trancher, et une décision se reconnaît à ce que l’on accepte de laisser : une formation que l’on n’achètera pas, une belle idée qui attendra, un « oui » que l’on ne dira plus. Tant que l’on n’a rien coupé, on a seulement fait un vœu de plus.
+Puis décidez. Des vœux, nous en avons fait tous les 31 décembre. Une décision se reconnaît à ce que l’on accepte de laisser : une formation que l’on n’achètera pas, une belle idée qui attendra, un « oui » que l’on ne dira plus. Tant que l’on n’a rien coupé, on a seulement fait un vœu de plus.
 
-Prenez votre feuille, et écrivez tout en haut : **« 2027 est l’année où je passe à un autre niveau. »** En dessous, écrivez ce que vous acceptez de laisser attendre pour cela. Mettez la date, et signez.
+Avant de continuer, répondez honnêtement à une question. 2027 sera-t-elle une année chargée de plus, ou celle où vous passez à un autre niveau ?
 
-La suite de ce texte s’adresse à la personne qui vient de signer. Sa colère la portera une semaine, peut-être deux. Pour tenir toute l’année, il lui faut une méthode, et cette méthode commence par une chose, une seule, qui tombe pour de bon.
+Si vous venez de choisir la seconde, la suite de ce texte est pour vous. La colère vous portera une semaine, peut-être deux. Pour tenir toute l’année, il vous faut une méthode, et cette méthode commence par une chose, une seule, qui tombe pour de bon.
 
 **17 fois plus grand**
 
@@ -116,7 +116,7 @@ Car elle arrivera, et elle sera vraiment belle : les distractions des gens sér
 
 Un projet qui attend parce que vous l’avez décidé ne pèse presque rien. Celui que l’on fuit nous suit partout.
 
-Vous aurez aussi besoin de quelqu’un qui a le droit de vous contredire. Dites-lui quelle file vous avez choisie, et demandez-lui de vous arrêter le jour où vous en ouvrirez une autre. Autour d’Anselme, il y a des gens qui l’aiment et qui n’osent plus rien lui dire. J’en fais partie, et je crains qu’il ne prenne notre silence pour un encouragement.
+Vous aurez aussi besoin de quelqu’un qui a le droit de vous contredire. Dites-lui quelle file vous avez choisie, et envoyez-lui une phrase chaque dimanche soir : le domino qui est tombé cette semaine. Le jour où il tombera ailleurs, ou pas du tout, cette personne le verra avant vous. Autour d’Anselme, il y a des gens qui l’aiment et qui n’osent plus rien lui dire. J’en fais partie, et je crains qu’il ne prenne notre silence pour un encouragement.
 
 Et puis il existe un compagnon qui ne dort jamais, et qui trouve presque toutes vos idées excellentes. Vous lui avez peut-être parlé aujourd’hui.
 
@@ -124,9 +124,9 @@ Et puis il existe un compagnon qui ne dort jamais, et qui trouve presque toutes 
 
 L’IA devait nous rendre du temps, et elle le fait. Seulement, elle nous rend deux heures, et nous ouvrons deux projets. En décembre, nous sommes aussi fatigués qu’avant, avec davantage de dominos penchés, et nous travaillons pour l’outil qui devait travailler pour nous. Voilà comment il nous asservit, sans jamais nous forcer.
 
-**Elle peut aussi nous libérer.** Dans chaque file, il y a des dominos qu’il faut bien pousser, et qui ne vous apprennent plus rien : les formulaires, la mise en page, les factures, les relances, le tri. Le blog sur lequel vous lisez ces lignes a été déplacé ce mois-ci par un agent d’IA (Claude Code, en l’occurrence) : les articles, vos commentaires, les anciennes adresses, et quelques centaines de fautes d’orthographe que je vous avais laissées. Pendant ce temps, j’écrivais [un livre sur l’IA en 2026](https://adn2035.github.io/Alain-Didier-Noutchegueme/vulgarisation/ia-2026-ere-des-agents/). Le petit domino est tombé sans moi, et j’ai pu pousser le grand.
+L’IA peut aussi nous libérer. Dans chaque file, il y a des dominos qu’il faut bien pousser, et qui ne vous apprennent plus rien : les formulaires, la mise en page, les factures, les relances, le tri. Le blog sur lequel vous lisez ces lignes a été déplacé ce mois-ci par un agent d’IA (Claude Code, en l’occurrence) : les articles, vos commentaires, les anciennes adresses, et quelques centaines de fautes d’orthographe que je vous avais laissées. Pendant ce temps, j’écrivais [un livre sur l’IA en 2026](https://adn2035.github.io/Alain-Didier-Noutchegueme/vulgarisation/ia-2026-ere-des-agents/). Le petit domino est tombé sans moi, et j’ai pu pousser le grand.
 
-**Et elle peut nous augmenter,** si nous gardons pour nous le travail qui rend fort. Des chercheurs ont suivi [près de mille lycéens](https://doi.org/10.1073/pnas.2422633122) pendant leurs exercices de mathématiques. Ceux qui avaient un assistant semblable à ChatGPT ont eu des notes supérieures de 48 % à l’entraînement. Puis on le leur a retiré, et le résultat est brutal : ils ont fait 17 % de moins que ceux qui n’y avaient jamais touché. Ils avaient eu les réponses sans faire le chemin.
+Et elle peut nous augmenter, si nous gardons pour nous le travail qui rend fort. Des chercheurs ont suivi [près de mille lycéens](https://doi.org/10.1073/pnas.2422633122) pendant leurs exercices de mathématiques. Ceux qui avaient un assistant semblable à ChatGPT ont eu des notes supérieures de 48 % à l’entraînement. Puis on le leur a retiré, et le résultat est brutal : ils ont fait 17 % de moins que ceux qui n’y avaient jamais touché. Un autre groupe avait reçu une version qui donnait des indices plutôt que la solution, et chez lui, le dégât avait en grande partie disparu. Les premiers avaient eu les réponses sans faire le chemin.
 
 L’IA multiplie ce qu’on lui apporte. Donnez un micro à quelqu’un qui chante faux : toute la salle l’entendra mieux, et il chantera toujours faux. Dans son encyclique [*Magnifica Humanitas*](https://www.vatican.va/content/leo-xiv/fr/encyclicals/documents/20260515-magnifica-humanitas.html), le pape Léon XIV écrit que « nous devons nous éduquer à jeûner de l’IA ». Je m’en sers intensément, et quand je veux vraiment apprendre quelque chose, je la ferme. J’ai ainsi passé deux jours sur des articles de géométrie statistique, le cahier ouvert, à me tromper et à recommencer à la main. C’était lent, et c’est à moi maintenant. Quand je la rouvre, elle a quelque chose à multiplier.
 
@@ -150,9 +150,10 @@ Je ne peux pas vous promettre cette seconde soirée. La vie pousse aussi ses pro
 
 Reprenez la feuille.
 
-1. Sous votre signature, écrivez la file de vos trois prochains mois.
-2. À côté, écrivez son plus petit domino, celui d’aujourd’hui.
-3. Poussez-le avant de dormir.
+1. Écrivez tout en haut : **« 2027 est l’année où je passe à un autre niveau. »** Mettez la date, et signez.
+2. Choisissez la file de vos trois prochains mois, et donnez aux autres un petit geste, ou une date.
+3. Écrivez le plus petit domino de cette file, celui d’aujourd’hui.
+4. Poussez-le avant de dormir.
 
 Il est petit, il ne devrait pas vous prendre dix minutes. Vous vous coucherez avec un domino déjà tombé, et votre année 2027 aura commencé un peu avant celle des autres.
 
