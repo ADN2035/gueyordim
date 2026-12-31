@@ -10,19 +10,19 @@ image: "/vignettes/2027-passer-a-un-autre-niveau.jpg"
 
 Bonne année 2028.
 
-Vous avez bien lu. 2027 vient de se terminer. Autour de la table, quelqu’un vous demande ce que vous en avez fait, et vous répondez : « Elle a été chargée. »
+Vous avez bien lu. 2027 vient de se terminer. Autour du poulet et du vin, quelqu’un vous demande ce que vous en avez fait, et vous répondez : « Elle a été chargée. »
 
-C’est vrai. Trois formations commencées, un certificat de plus, deux projets lancés avec l’IA en une fin de semaine. Vous n’avez pas été paresseux un seul jour. On vous félicite, vous souriez, et vous changez vite de sujet.
+C’est vrai. Trois formations entamées, un certificat de plus, deux projets lancés avec l’IA en une fin de semaine. Vous n’avez pas été paresseux un seul jour. On vous félicite, vous souriez, et vous changez vite de sujet.
 
-Car il y a un projet dont vous ne parlez plus, celui qui devait changer votre vie. Il est exactement là où vous l’aviez laissé en mars.
+Car il y a un projet dont vous ne parlez plus, parce que vous en avez honte : celui qui devait changer votre vie. Il est exactement là où vous l’aviez laissé en mars.
 
 En mars 2026.
 
-Maintenant, revenez à ce soir. 2027 n’a pas commencé, et rien de tout cela n’est encore arrivé.
+Maintenant, revenez à ce soir : le 31 décembre 2026. 2027 n’a pas commencé, et rien de tout cela n’est encore arrivé.
 
 Bonjour à tous, c’est Alain Didier. Ressortez votre feuille, et n’effacez rien.
 
-Cette feuille, je vous ai proposé de [la remplir](/2024/01/12/ma-methode-pour-tenir-les-resolutions-du-nouvel-an-trouver-votre-ikigai/) il y a trois ans, avec tout ce que vous vouliez être, avoir, faire, voir, et laisser derrière vous. Sur celle que je donnais en exemple, il y avait un mariage, la Bible à lire en entier, un prix Nobel, les Jeux olympiques et un milliard. L’année suivante, nous avons appris à [regarder notre année en face](/2024/12/28/transformez-vos-erreurs-en-succes-le-bilan-annuel/), et l’année dernière, à [cesser d’être en mouvement, et à agir véritablement](/2025/12/27/comment-passer-de-la-planification-a-laction-en-2026/).
+Cette feuille, je vous ai proposé de [la remplir](/2024/01/12/ma-methode-pour-tenir-les-resolutions-du-nouvel-an-trouver-votre-ikigai/) il y a trois ans, avec tout ce que vous envisagiez d’être, d’avoir, de faire, de voir, et de laisser derrière vous. Sur celle que je donnais en exemple, il y avait un mariage, la Bible à lire en entier, un prix Nobel, les Jeux olympiques et un milliard. L’année d’après, nous avons appris à [regarder notre année en face](/2024/12/28/transformez-vos-erreurs-en-succes-le-bilan-annuel/), et l’année dernière, à [cesser d’être en mouvement, et à agir véritablement](/2025/12/27/comment-passer-de-la-planification-a-laction-en-2026/).
 
 Si l’un de vos rêves vous gêne un peu quand vous le relisez, tant il est grand, laissez-le surtout où il est. Je viens vous parler de ce qui se trouve entre cette feuille et demain matin, parce que c’est là que nous nous perdons presque tous.
 
@@ -34,13 +34,13 @@ J’y ai vu tomber quelqu’un de vraiment très ambitieux.
 
 **Anselme a raison**
 
-Je l’appellerai Anselme. C’est un cadet, il prépare un doctorat, il a déjà d’autres diplômes, et il a aussi en tête un podcast, des formations à donner et des livres à écrire. Anselme est convaincu que tout est possible dans la vie, et que le comment viendra de lui-même.
+Je l’appellerai Anselme. C’est un cadet, il prépare un doctorat, il a déjà d’autres diplômes, et il a aussi en tête de créer un podcast, de donner des formations et d’écrire des livres. Anselme est convaincu que tout est possible dans la vie, et que le comment viendra de lui-même.
 
 Cette année, il m’a écrit pour me demander conseil : il venait d’être admis dans un master de plus, dans un domaine qui n’avait rien à voir avec le reste. Je lui ai suggéré de ne surtout pas abandonner cette idée, mais de terminer d’abord ce qui était en cours. Il m’a répondu « ok », puis il s’est inscrit, et c’est seulement ensuite qu’il a commencé à réfléchir à ce qu’il allait en faire.
 
 Ce « ok », beaucoup d’entre nous l’ont déjà envoyé à quelqu’un. On demande un conseil, mais en réalité l’on espère au fond une permission.
 
-Je ne lui ai pas dit tout ce que je pensais. Anselme range parmi les « personnes limitantes » les proches qui lui répètent que c’est impossible, et je n’avais pas envie d’aller les rejoindre. Je l’écris donc ici, parce que cela nous concerne tous, à commencer par moi. **Anselme a raison sur l’ambition**. On peut vouloir un doctorat, un livre et une entreprise dans la même vie, et je lui souhaite d’avoir les trois. Il se trompe seulement sur le comment, qui vient rarement de lui-même : il se construit, et il a un ordre.
+Je ne lui ai pas dit tout ce que je pensais. Anselme range dans la liste des « personnes limitantes » les proches qui lui répètent que c’est impossible, et je n’avais pas envie de grossir cette liste. Je l’écris donc ici, parce que cela nous concerne tous, à commencer par moi. **Anselme a raison sur l’ambition**. On peut vouloir un doctorat, un livre et une entreprise dans la même vie, et je lui souhaite d’avoir les trois. Il se trompe seulement sur le comment, qui vient rarement de lui-même : il se construit, et il a un ordre.
 
 **Comment perdre cinq ans en travaillant dur**
 
@@ -50,7 +50,23 @@ Les jeux vidéo sont donc exclus, sa mère s’en apercevrait. Commencez plutôt
 
 Au bout de cinq ans, il aura tout commencé. Il ne pourra vous montrer presque rien de fini, et il sera épuisé et à la limite du burn-out.
 
-On peut comprendre tout cela et continuer quand même, parce que commencer est agréable et que finir fait un peu peur. Un projet commencé peut encore devenir n’importe quoi. Un projet terminé reçoit une note, un prix, un silence, un client qui dit non. Tant que tout est commencé, rien n’est encore raté, et l’on peut vivre longtemps dans cette salle d’attente. Pour en sortir, il faut qu’une chose, une seule, tombe pour de bon.
+On peut comprendre tout cela et continuer quand même, parce que commencer est agréable et que finir fait un peu peur. Un projet commencé peut encore devenir n’importe quoi. Un projet terminé reçoit une note, un prix, un silence, un client qui dit non. Tant que tout est commencé, rien n’est encore raté, et l’on peut vivre longtemps dans cette salle d’attente.
+
+**Décidez**
+
+Maintenant, relisez cette mission en mettant votre prénom à la place du jeune homme.
+
+Personne ne vous l’a confiée. C’est vous qui avez ouvert la deuxième formation quand la première devenait difficile. C’est vous qui avez annoncé le projet, reçu les félicitations, et refermé le dossier. Un ennemi n’aurait pas fait mieux.
+
+Vous souvenez-vous de la première fois où vous avez parlé de ce rêve à quelqu’un ? Vous parliez trop vite, et vos yeux brillaient. La dernière fois que l’on vous a demandé des nouvelles, vous avez répondu : « Ça avance. » Puis on a cessé de vous demander. Presque personne n’abandonne son rêve à voix haute. On dit « l’année prochaine », on le dit cinq ans de suite, et un soir on s’aperçoit que l’on n’en parle plus.
+
+Si quelqu’un d’autre vous avait volé ces années, vous seriez furieux, et vous ne lui pardonneriez pas. Alors soyez furieux ce soir. Cette colère est juste, et c’est même une bonne nouvelle : on ne se fâche pas pour un rêve qui est mort. Tournez-la contre cette façon de vivre, et gardez votre respect pour vous-même, vous en aurez besoin demain matin.
+
+Puis décidez. Des vœux, nous en avons fait tous les 31 décembre. Décider vient d’un verbe latin qui veut dire trancher, et une décision se reconnaît à ce que l’on accepte de laisser : une formation que l’on n’achètera pas, une belle idée qui attendra, un « oui » que l’on ne dira plus. Tant que l’on n’a rien coupé, on a seulement fait un vœu de plus.
+
+Prenez votre feuille, et écrivez tout en haut : **« 2027 est l’année où je passe à un autre niveau. »** En dessous, écrivez ce que vous acceptez de laisser attendre pour cela. Mettez la date, et signez.
+
+La suite de ce texte s’adresse à la personne qui vient de signer. Sa colère la portera une semaine, peut-être deux. Pour tenir toute l’année, il lui faut une méthode, et cette méthode commence par une chose, une seule, qui tombe pour de bon.
 
 **17 fois plus grand**
 
@@ -100,39 +116,33 @@ Car elle arrivera, et elle sera vraiment belle : les distractions des gens sér
 
 Un projet qui attend parce que vous l’avez décidé ne pèse presque rien. Celui que l’on fuit nous suit partout.
 
-Et si l’idée ne peut vraiment pas patienter, dites à voix haute ce qu’elle remplace. Une chose entre, une chose sort.
-
-Vous aurez aussi besoin de quelqu’un. Il y a deux ans, je vous proposais d’envoyer votre bilan, une fois l’an, à une personne que vous respectez. Cette fois, envoyez-lui trois lignes chaque dimanche soir : ce qui est tombé cette semaine, ce que vous avez mis en attente, et le domino de la semaine prochaine. Choisissez une personne qui a le droit de vous contredire, et dites-le-lui d’avance. Autour d’Anselme, il y a des gens qui l’aiment et qui n’osent plus rien lui dire. J’en fais partie, et je crains qu’il ne prenne notre silence pour un encouragement.
+Vous aurez aussi besoin de quelqu’un qui a le droit de vous contredire. Dites-lui quelle file vous avez choisie, et demandez-lui de vous arrêter le jour où vous en ouvrirez une autre. Autour d’Anselme, il y a des gens qui l’aiment et qui n’osent plus rien lui dire. J’en fais partie, et je crains qu’il ne prenne notre silence pour un encouragement.
 
 Et puis il existe un compagnon qui ne dort jamais, et qui trouve presque toutes vos idées excellentes. Vous lui avez peut-être parlé aujourd’hui.
 
 **L’IA dans la file**
 
-L’IA devait nous rendre du temps. Or, en 1865 déjà, l’économiste William Stanley Jevons remarquait une chose étrange. Les machines à vapeur avaient besoin de moins en moins de charbon pour faire le même travail, et l’Angleterre en brûlait pourtant de plus en plus : puisque la vapeur coûtait moins cher, on en mettait partout. Il nous arrive quelque chose de semblable. L’IA nous rend deux heures, et nous ouvrons deux projets. En décembre, nous sommes aussi fatigués qu’avant, avec davantage de dominos penchés, et nous travaillons pour l’outil qui devait travailler pour nous.
+L’IA devait nous rendre du temps, et elle le fait. Seulement, elle nous rend deux heures, et nous ouvrons deux projets. En décembre, nous sommes aussi fatigués qu’avant, avec davantage de dominos penchés, et nous travaillons pour l’outil qui devait travailler pour nous. Voilà comment il nous asservit, sans jamais nous forcer.
 
-On peut s’en servir autrement. Dans chaque file, il y a des dominos qu’il faut bien pousser, et qui ne vous apprennent plus rien : les formulaires, la mise en page, les factures, les relances, le tri. Le blog sur lequel vous lisez ces lignes a été déplacé ce mois-ci, et c’est un agent d’IA (Claude Code, en l’occurrence) qui a porté les cartons : les articles, vos commentaires, les anciennes adresses, et quelques centaines de fautes d’orthographe que je vous avais laissées. Pendant ce temps, j’écrivais [un livre sur l’IA en 2026](https://adn2035.github.io/Alain-Didier-Noutchegueme/vulgarisation/ia-2026-ere-des-agents/) qui sert à mon travail de consultant stratégique en IA. Le petit domino est tombé sans moi, et j’ai pu pousser le grand.
+**Elle peut aussi nous libérer.** Dans chaque file, il y a des dominos qu’il faut bien pousser, et qui ne vous apprennent plus rien : les formulaires, la mise en page, les factures, les relances, le tri. Le blog sur lequel vous lisez ces lignes a été déplacé ce mois-ci par un agent d’IA (Claude Code, en l’occurrence) : les articles, vos commentaires, les anciennes adresses, et quelques centaines de fautes d’orthographe que je vous avais laissées. Pendant ce temps, j’écrivais [un livre sur l’IA en 2026](https://adn2035.github.io/Alain-Didier-Noutchegueme/vulgarisation/ia-2026-ere-des-agents/). Le petit domino est tombé sans moi, et j’ai pu pousser le grand.
 
-J’en tire une règle : **confiez à l’IA les dominos que vous savez déjà pousser, et gardez ceux qui doivent vous rendre plus fort.**
+**Et elle peut nous augmenter,** si nous gardons pour nous le travail qui rend fort. Des chercheurs ont suivi [près de mille lycéens](https://doi.org/10.1073/pnas.2422633122) pendant leurs exercices de mathématiques. Ceux qui avaient un assistant semblable à ChatGPT ont eu des notes supérieures de 48 % à l’entraînement. Puis on le leur a retiré, et le résultat est brutal : ils ont fait 17 % de moins que ceux qui n’y avaient jamais touché. Ils avaient eu les réponses sans faire le chemin.
 
-La deuxième moitié de la phrase est celle que l’on oublie. Des chercheurs ont suivi [près de mille lycéens](https://doi.org/10.1073/pnas.2422633122) pendant leurs exercices de mathématiques. Ceux qui disposaient d’un assistant semblable à ChatGPT ont obtenu des notes supérieures de 48 % à l’entraînement. Puis on leur a retiré l’assistant, et le résultat est brutal : ils ont fait 17 % de moins que ceux qui n’y avaient jamais touché. Un autre groupe avait reçu une version qui donnait des indices plutôt que la solution, et chez lui le dégât avait en grande partie disparu. Les premiers avaient eu les réponses sans faire le chemin.
+L’IA multiplie ce qu’on lui apporte. Donnez un micro à quelqu’un qui chante faux : toute la salle l’entendra mieux, et il chantera toujours faux. Dans son encyclique [*Magnifica Humanitas*](https://www.vatican.va/content/leo-xiv/fr/encyclicals/documents/20260515-magnifica-humanitas.html), le pape Léon XIV écrit que « nous devons nous éduquer à jeûner de l’IA ». Je m’en sers intensément, et quand je veux vraiment apprendre quelque chose, je la ferme. J’ai ainsi passé deux jours sur des articles de géométrie statistique, le cahier ouvert, à me tromper et à recommencer à la main. C’était lent, et c’est à moi maintenant. Quand je la rouvre, elle a quelque chose à multiplier.
 
-L’IA multiplie ce qu’on lui apporte. Donnez un micro à quelqu’un qui chante faux : toute la salle l’entendra mieux, et il chantera toujours faux.
+Une seule règle suffit donc : **confiez à l’IA les dominos que vous savez déjà pousser, et gardez ceux qui doivent vous rendre plus fort.** Si vous en avez les moyens, payez l’un de ces outils, car c’est sur vous que vous investissez. Sinon, ChatGPT ouvre [même aux comptes gratuits](https://help.openai.com/en/articles/11780217-using-study-mode-in-chatgpt) un mode d’étude qui vous guide pas à pas. Celui qui s’en sert pour apprendre peut aller plus loin que celui qui paie pour éviter l’exercice.
 
-Dans son encyclique [*Magnifica Humanitas*](https://www.vatican.va/content/leo-xiv/fr/encyclicals/documents/20260515-magnifica-humanitas.html), publiée en mai, le pape Léon XIV écrit que « nous devons nous éduquer à jeûner de l’IA ». Le mot est bien choisi, car celui qui jeûne n’a rien contre la nourriture ; il s’assure qu’elle ne le commande pas. Je me sers de l’IA intensément, et quand je veux vraiment apprendre quelque chose, je la ferme. J’ai ainsi passé deux jours sur des articles de géométrie statistique, le cahier ouvert, à écrire, à me tromper et à recommencer à la main. C’était lent, et c’est à moi maintenant.
-
-Faites-le pour les dominos qui comptent. Écrivez d’abord votre propre brouillon, même mauvais, puis ouvrez l’IA et demandez-lui où vous vous trompez.
-
-Reste la question de l’argent. Je répète souvent que ces outils sont devenus très forts, et un proche ne voyait pas de quoi je parlais. J’ai fini par comprendre : il n’avait essayé que des versions gratuites. Nous avons installé Antigravity, un outil plus avancé de l’IA Gemini, et je lui ai montré comment s’en servir pour apprendre à coder, sans passer ses soirées à chercher une virgule oubliée. Si vous en avez les moyens, payez l’un de ces outils ; c’est sur vous que vous investissez. Si vous ne les avez pas, vous n’êtes pas hors-jeu. ChatGPT, par exemple, ouvre [même aux comptes gratuits](https://help.openai.com/en/articles/11780217-using-study-mode-in-chatgpt) un mode d’étude qui vous guide pas à pas au lieu de livrer la solution. Celui qui s’en sert pour apprendre peut aller plus loin que celui qui paie pour éviter l’exercice.
-
-Vous avez maintenant une file, un premier domino et un levier. Vous pouvez aussi fermer cette page, et ne rien changer.
+Vous avez décidé. Vous avez une file, un premier domino et un levier. Voyons où cela vous mène dans un an.
 
 **Deux 31 décembre**
 
-Retournons à la table. Nous sommes le 31 décembre 2027, et il y a deux versions de cette soirée.
+Retournons au poulet et au vin. Nous sommes le 31 décembre 2027, et il y a deux versions de cette soirée.
 
 La première, vous la connaissez déjà. L’année a été chargée, vous avez six nouvelles à raconter, et elles commencent toutes par « je suis en train de ».
 
 Dans la seconde, vous avez moins de choses à raconter, mais il y en a une que l’on peut toucher : un diplôme, un contrat signé, un manuscrit, un loyer payé sans trembler, une maison où l’on se parle de nouveau. Un plus jeune vous demande comment vous avez fait. Vous pourriez lui parler de courage. Vous lui montrez la file, en commençant par le petit domino, et il est un peu déçu, parce que c’était trois onglets et une page à lire. Puis il regarde le dernier.
+
+Plus tard dans la soirée, vous ressortez la feuille. La ligne qui vous gênait un peu, tant elle était grande, est toujours là. Elle ne vous gêne plus.
 
 Je ne peux pas vous promettre cette seconde soirée. La vie pousse aussi ses propres dominos, et certains nous tombent dessus sans prévenir. La première, en revanche, vient toute seule.
 
@@ -140,10 +150,9 @@ Je ne peux pas vous promettre cette seconde soirée. La vie pousse aussi ses pro
 
 Reprenez la feuille.
 
-1. Choisissez la file de vos trois prochains mois, et écrivez à côté pourquoi c’est elle.
-2. Écrivez son plus petit domino, celui d’aujourd’hui.
-3. Donnez à chacune des autres files un petit geste, ou une date.
-4. Poussez le premier domino avant de dormir.
+1. Sous votre signature, écrivez la file de vos trois prochains mois.
+2. À côté, écrivez son plus petit domino, celui d’aujourd’hui.
+3. Poussez-le avant de dormir.
 
 Il est petit, il ne devrait pas vous prendre dix minutes. Vous vous coucherez avec un domino déjà tombé, et votre année 2027 aura commencé un peu avant celle des autres.
 
